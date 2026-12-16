@@ -1,0 +1,7 @@
+  HARI 1
+  Pagi   : nasi, telur dadar, tumis buncis, air putih
+  Selingan: pisang
+  Siang  : nasi, ikan bakar, sayur bayam, tempe
+  Selingan: pepaya
+  Malam  : nasi, ayam rebus, capcay
+  Catatan: contoh umum untuk orang dewasa sehat.

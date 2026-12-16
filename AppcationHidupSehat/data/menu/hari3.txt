@@ -1,0 +1,7 @@
+  HARI 3
+  Pagi   : roti gandum, telur, susu
+  Selingan: apel
+  Siang  : nasi, ayam panggang, gado-gado
+  Selingan: ubi rebus
+  Malam  : nasi, sup ikan, tumis tahu dan wortel
+  Catatan: contoh umum untuk orang dewasa sehat.
